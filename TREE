@@ -1,0 +1,13 @@
+class Node:
+    def __init__(self, value):
+        self.value = value
+        self.left = None   # left child
+        self.right = None  # right child
+
+# Create tree nodes
+root = Node(10)
+root.left = Node(20)
+root.right = Node(30)
+root.left.left = Node(40)
+root.left.right = Node(50)
+root.right.left = Node(60)
